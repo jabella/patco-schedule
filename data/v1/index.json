@@ -1,15 +1,15 @@
 {
- "feed_sha1": "17a5dab16642",
- "feed_version": "20",
- "first_day": "20260924",
- "last_day": "20261231",
+ "feed_sha1": "4ea9892dde05",
+ "feed_version": "21",
+ "first_day": "20261123",
+ "last_day": "20271231",
  "services": {
   "s0": "194 Saturday",
   "s1": "194 Sunday",
   "s2": "194 Weekday",
-  "s3": "Bike MS",
-  "s4": "Day Base Track Work",
-  "s5": "Sunday B"
+  "s3": "Black Friday",
+  "s4": "Thanksgiving Day",
+  "s5": "Thanksgiving Eve"
  },
  "stops": [
   {
