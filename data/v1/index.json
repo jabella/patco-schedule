@@ -1,15 +1,17 @@
 {
- "feed_sha1": "4ea9892dde05",
- "feed_version": "21",
- "first_day": "20261123",
+ "feed_sha1": "608e7da7d477",
+ "feed_version": "22",
+ "first_day": "20261125",
  "last_day": "20271231",
  "services": {
   "s0": "194 Saturday",
   "s1": "194 Sunday",
   "s2": "194 Weekday",
   "s3": "Black Friday",
-  "s4": "Thanksgiving Day",
-  "s5": "Thanksgiving Eve"
+  "s4": "Saturday B",
+  "s5": "Sunday B",
+  "s6": "Thanksgiving Day",
+  "s7": "Thanksgiving Eve"
  },
  "stops": [
   {
