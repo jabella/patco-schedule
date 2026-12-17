@@ -1,14 +1,16 @@
 {
- "feed_sha1": "8da1466c4eef",
- "feed_version": "23",
- "first_day": "20261130",
+ "feed_sha1": "5e064adbcd91",
+ "feed_version": "24",
+ "first_day": "20261217",
  "last_day": "20271231",
  "services": {
   "s0": "194 Saturday",
   "s1": "194 Sunday",
   "s2": "194 Weekday",
-  "s3": "Saturday B",
-  "s4": "Sunday B"
+  "s3": "Christmas Day",
+  "s4": "Christmas Eve",
+  "s5": "Saturday B",
+  "s6": "Sunday B"
  },
  "stops": [
   {
